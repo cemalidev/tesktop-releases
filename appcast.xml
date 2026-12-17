@@ -64,5 +64,14 @@
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/cemalidev/tesktop-releases/releases/download/v1.0.15/Tesktop-1.0.15.dmg" length="4132842" type="application/octet-stream" sparkle:edSignature="N+iHR8JDQ9jKvYBvcWlHVT3D+mbUvz3fOKDEfOwEwnCkQaeHWdZmvzdKG1+wXC6QZDQk6nm5hV+k0YRqRD18Bg==" />
     </item>
+    <item>
+      <title>Version 1.0.16</title>
+      <description>&lt;div style="font:13px -apple-system,system-ui,sans-serif;line-height:1.45"&gt;&lt;h3 style="font-size:13px;margin:10px 0 4px"&gt;Improved&lt;/h3&gt;&lt;ul style="margin:0;padding-left:18px"&gt;&lt;li&gt;Simpler pairing: Tesktop now shows one address to type in your Tesla.&lt;/li&gt;&lt;li&gt;The tesk.top shortcut is optional in Settings and only appears when it can work.&lt;/li&gt;&lt;li&gt;Fewer system prompts the first time you open Tesktop.&lt;/li&gt;&lt;/ul&gt;&lt;p style="margin-top:10px"&gt;&lt;a href="https://tesktop.com/changelog/#v1-0-16"&gt;All changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 13:44:45 +0000</pubDate>
+      <sparkle:version>1.0.16</sparkle:version>
+      <sparkle:shortVersionString>1.0.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/cemalidev/tesktop-releases/releases/download/v1.0.16/Tesktop-1.0.16.dmg" length="4124829" type="application/octet-stream" sparkle:edSignature="LfveyDRssL3oVqFucrP9U3xpkdDBAh+4KJc62kylxCn910sC26lrSYZ0X80kzjLCWoe02fewZdR3eL+yFyJ8DQ==" />
+    </item>
   </channel>
 </rss>
