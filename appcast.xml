@@ -73,5 +73,14 @@
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/cemalidev/tesktop-releases/releases/download/v1.0.16/Tesktop-1.0.16.dmg" length="4124829" type="application/octet-stream" sparkle:edSignature="LfveyDRssL3oVqFucrP9U3xpkdDBAh+4KJc62kylxCn910sC26lrSYZ0X80kzjLCWoe02fewZdR3eL+yFyJ8DQ==" />
     </item>
+    <item>
+      <title>Version 1.0.17</title>
+      <description>&lt;div style="font:13px -apple-system,system-ui,sans-serif;line-height:1.45"&gt;&lt;h3 style="font-size:13px;margin:10px 0 4px"&gt;New&lt;/h3&gt;&lt;ul style="margin:0;padding-left:18px"&gt;&lt;li&gt;Step-by-step connection guide inside the app: pick where your Tesla is and follow the steps on screen.&lt;/li&gt;&lt;li&gt;Built-in video guide for making your Mac the Tesla's Wi-Fi, with each step checked off as you finish it.&lt;/li&gt;&lt;/ul&gt;&lt;h3 style="font-size:13px;margin:10px 0 4px"&gt;Improved&lt;/h3&gt;&lt;ul style="margin:0;padding-left:18px"&gt;&lt;li&gt;Clearer pairing instructions in plain words, with the address to type always in view.&lt;/li&gt;&lt;li&gt;If your Tesla can't connect, a quick check with your phone shows whether your Wi-Fi is the problem.&lt;/li&gt;&lt;/ul&gt;&lt;h3 style="font-size:13px;margin:10px 0 4px"&gt;Fixed&lt;/h3&gt;&lt;ul style="margin:0;padding-left:18px"&gt;&lt;li&gt;Fixed the Mac showing &amp;quot;Waiting for Tesla&amp;quot; while the Tesla was already showing your screen.&lt;/li&gt;&lt;li&gt;Fixed a wrong pairing address on Macs that also run virtual machines.&lt;/li&gt;&lt;/ul&gt;&lt;p style="margin-top:10px"&gt;&lt;a href="https://tesktop.com/changelog/#v1-0-17"&gt;All changes&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 19:54:35 +0000</pubDate>
+      <sparkle:version>1.0.17</sparkle:version>
+      <sparkle:shortVersionString>1.0.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/cemalidev/tesktop-releases/releases/download/v1.0.17/Tesktop-1.0.17.dmg" length="5768222" type="application/octet-stream" sparkle:edSignature="uo0kQYEohvubeZZBxQLttVF3KrDtlMGoCG15X24uZ+GVU6U1BdjN/Chm40kYPxM9BSDsllYUaghZj3qMJWJCCA==" />
+    </item>
   </channel>
 </rss>
